@@ -1,0 +1,1 @@
+# CSQP – Symbolic Kernel POC

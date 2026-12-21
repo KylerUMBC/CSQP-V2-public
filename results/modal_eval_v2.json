@@ -1,0 +1,17 @@
+{
+  "text_to_prog_recall_at_k_test": 0.08823529411764706,
+  "io_to_prog_recall_at_k_test": 0.11764705882352941,
+  "text_to_prog_recall_at_k_train": 0.03988326848249027,
+  "io_to_prog_recall_at_k_train": 0.024319066147859923,
+  "mean_cosine_text_io": 0.7266194130015154,
+  "mean_cosine_io_prog": 0.13664103864048469,
+  "mean_cosine_text_prog": 0.42729983490009543,
+  "k": 5,
+  "n_total": 1062,
+  "n_test": 34,
+  "n_train": 1028,
+  "int_text_recall_test": 0.0,
+  "int_io_recall_test": 0.0,
+  "bool_text_recall_test": 0.21428571428571427,
+  "bool_io_recall_test": 0.2857142857142857
+}

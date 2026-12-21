@@ -1,0 +1,9 @@
+metric,on_mean,on_std,off_mean,off_std,delta_mean
+text_to_prog_recall_at_k_test,0.058824,0.032219,0.041176,0.023529,+0.017647
+io_to_prog_recall_at_k_test,0.082353,0.034300,0.100000,0.039896,-0.017647
+gold_text_to_prog_recall_at_k_test,0.135294,0.029994,0.111765,0.022010,+0.023529
+gold_io_to_prog_recall_at_k_test,0.147059,0.026307,0.158824,0.029994,-0.011765
+gold_int_text_recall_test,0.105263,0.047075,0.084211,0.042105,+0.021053
+gold_int_io_recall_test,0.105263,0.000000,0.084211,0.042105,+0.021053
+gold_bool_text_recall_test,0.185714,0.057143,0.157143,0.053452,+0.028571
+gold_bool_io_recall_test,0.214286,0.063888,0.271429,0.069985,-0.057143

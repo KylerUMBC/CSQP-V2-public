@@ -1,0 +1,25 @@
+Required Notice: Copyright (c) 2026 KylerUMBC
+
+License Scope
+-------------
+The PolyForm Noncommercial License 1.0.0 (SPDX: PolyForm-Noncommercial-1.0.0) in
+LICENSE applies only to original CSQP-V2 project source code, documentation, and
+notebooks in this repository that the licensor has the right to license.
+
+Lineage and Prior Grants
+------------------------
+- CSQP-V2 builds directly on CSQP-V1 (including shared core modules and
+  `docs/CSQP_V1_PAPER.md`), licensed consistently under PolyForm Noncommercial
+  License 1.0.0 to the extent licensable.
+- Nothing in LICENSE or this NOTICE revokes or alters any prior license grant
+  that may have been made for CSQP-V1 or CSQP-V2 earlier versions or prior
+  public distributions, if any.
+
+Third-Party Dependencies and External Data
+------------------------------------------
+- External Python dependencies listed in `requirements.txt` and `README.md` are
+  not bundled in this repository and remain governed by their respective
+  licenses.
+- Simple Wikipedia dumps (not bundled in this repository) are licensed by
+  Wikimedia under CC BY-SA 4.0 and GFDL; any redistributed pipeline artifacts
+  containing extracted Wikipedia text remain subject to those terms.
